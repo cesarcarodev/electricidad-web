@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOLTEX — Electricidad</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">VOLT<span>EX</span></div>
+  <div class="nav-links">
+    <a onclick="goTo('servicios')">Servicios</a>
+    <a onclick="goTo('equipo')">Equipo</a>
+    <a onclick="goTo('contacto')">Presupuesto</a>
+  </div>
+  <button class="nav-cta" onclick="goTo('contacto')">Llamar ahora</button>
+  <button class="hamburger" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a onclick="goTo('servicios');toggleMenu()">Servicios</a>
+  <a onclick="goTo('equipo');toggleMenu()">Equipo</a>
+  <a onclick="goTo('contacto');toggleMenu()">Presupuesto</a>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-img"><img src="img/hero.jpg" alt="Voltex"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tag">Electricistas · Benidorm · 24h</p>
+    <h1 class="hero-h1">ELECTRICISTAS<br><span class="outline">DE CONFIANZA.</span></h1>
+    <p class="hero-desc">Instalaciones eléctricas, reparaciones y urgencias en Benidorm y Costa Blanca. Presupuesto gratuito en 1 hora.</p>
+    <div class="hero-btns">
+      <button class="btn-yellow" onclick="goTo('contacto')">Pedir presupuesto</button>
+      <button class="btn-ghost" onclick="goTo('servicios')">Ver servicios</button>
+    </div>
+    <div class="urgencia-badge">
+      <span>⚡</span>
+      <div>
+        <div class="urg-title">Urgencias 24h</div>
+        <div class="urg-sub">Respuesta en menos de 1 hora</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hs"><div class="hs-num">+1.500</div><div class="hs-label">Instalaciones</div></div>
+    <div class="hs-div"></div>
+    <div class="hs"><div class="hs-num">18</div><div class="hs-label">Años</div></div>
+    <div class="hs-div"></div>
+    <div class="hs"><div class="hs-num">24h</div><div class="hs-label">Disponibles</div></div>
+  </div>
+</section>
+
+<section class="servicios" id="servicios">
+  <div class="sec-header">
+    <div><p class="sec-tag">Lo que hacemos</p><h2 class="sec-title">SERVICIOS</h2></div>
+    <p class="sec-note">Certificados y homologados. Garantía en todos los trabajos.</p>
+  </div>
+  <div class="sv-grid">
+    <div class="sv-card">
+      <div class="sv-img"><img src="img/serv1.jpg" alt="Instalaciones"></div>
+      <div class="sv-info">
+        <div class="sv-num">01</div>
+        <div class="sv-name">INSTALACIONES ELÉCTRICAS</div>
+        <div class="sv-desc">Instalaciones completas para viviendas, locales y naves industriales. Certificado eléctrico incluido.</div>
+        <div class="sv-price">Presupuesto gratis</div>
+      </div>
+    </div>
+    <div class="sv-card">
+      <div class="sv-img"><img src="img/serv2.jpg" alt="Cuadros"></div>
+      <div class="sv-info">
+        <div class="sv-num">02</div>
+        <div class="sv-name">CUADROS & AVERÍAS</div>
+        <div class="sv-desc">Reparación y sustitución de cuadros eléctricos, diferenciales y automáticos. Solución en el día.</div>
+        <div class="sv-price">desde 60€</div>
+      </div>
+    </div>
+    <div class="sv-card">
+      <div class="sv-img"><img src="img/serv3.jpg" alt="Domótica"></div>
+      <div class="sv-info">
+        <div class="sv-num">03</div>
+        <div class="sv-name">DOMÓTICA & SMART HOME</div>
+        <div class="sv-desc">Instalación de sistemas inteligentes. Control de luces, persianas y climatización desde el móvil.</div>
+        <div class="sv-price">desde 200€</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="equipo" id="equipo">
+  <p class="sec-tag">Nuestro equipo</p>
+  <h2 class="sec-title">ELECTRICISTAS CERTIFICADOS</h2>
+  <div class="eq-grid">
+    <div class="eq-card">
+      <div class="eq-img"><img src="img/equipo1.jpg" alt="Jefe"></div>
+      <div class="eq-info">
+        <div class="eq-name">MIGUEL TORRES</div>
+        <div class="eq-role">Electricista Jefe · 18 años exp.</div>
+        <div class="eq-bio">Instalador autorizado por la Generalitat Valenciana. Especialista en instalaciones industriales y domótica.</div>
+      </div>
+    </div>
+    <div class="eq-card eq-values">
+      <div class="eq-value"><span>⚡</span><div><strong>INSTALADOR AUTORIZADO</strong><p>Certificado por industria</p></div></div>
+      <div class="eq-value"><span>⚡</span><div><strong>PRESUPUESTO GRATIS</strong><p>Sin compromiso en menos de 1h</p></div></div>
+      <div class="eq-value"><span>⚡</span><div><strong>URGENCIAS 24H</strong><p>Disponibles todos los días</p></div></div>
+      <div class="eq-value"><span>⚡</span><div><strong>GARANTÍA 2 AÑOS</strong><p>En todas las instalaciones</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="contacto-inner">
+    <div class="sec-header">
+      <div><p class="sec-tag">Contáctanos</p><h2 class="sec-title">PEDIR PRESUPUESTO</h2></div>
+      <p class="sec-note">Respondemos en menos de 1 hora.</p>
+    </div>
+    <div class="form-grid">
+      <div class="fg"><label>Nombre</label><input type="text" id="res-nombre" placeholder="Tu nombre completo"></div>
+      <div class="fg"><label>Teléfono</label><input type="tel" id="res-tel" placeholder="+34 600 000 000"></div>
+      <div class="fg"><label>Tipo de servicio</label>
+        <select><option>Instalación eléctrica</option><option>Reparación / avería</option><option>Cuadro eléctrico</option><option>Domótica</option><option>Urgencia</option><option>Otro</option></select>
+      </div>
+      <div class="fg"><label>Urgencia</label>
+        <select><option>No es urgente</option><option>Esta semana</option><option>Hoy mismo</option><option>Ahora — urgencia</option></select>
+      </div>
+      <div class="fg"><label>Dirección</label><input type="text" placeholder="Tu dirección en Benidorm"></div>
+      <div class="fg"><label>Fecha preferida</label><input type="date" id="res-fecha"></div>
+      <div class="fg full" style="padding:0;">
+        <button class="btn-submit" onclick="enviarForm()">SOLICITAR PRESUPUESTO →</button>
+        <div class="success-msg" id="success-msg">✓ SOLICITUD RECIBIDA — TE LLAMAMOS EN MENOS DE 1 HORA</div>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="ci"><div class="ci-dot"></div><div><h4>Teléfono urgencias</h4><p>+34 965 666 777</p></div></div>
+      <div class="ci"><div class="ci-dot"></div><div><h4>Zona de trabajo</h4><p>Benidorm · Finestrat · Altea<br>Toda la Costa Blanca</p></div></div>
+      <div class="ci"><div class="ci-dot"></div><div><h4>Horario</h4><p>Lun–Vie: 8:00–20:00<br>Urgencias: 24h todos los días</p></div></div>
+      <div class="ci"><div class="ci-dot"></div><div><h4>Email</h4><p>info@voltex-benidorm.es</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer><p>© 2025 <span>VOLTEX</span> Electricidad · Benidorm · Urgencias 24h</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
